@@ -1,4 +1,4 @@
-# Pragyan Custom New Tab
+# A firefox Custom New Tab
 
 A fresh take on your Firefox home page. This extension replaces your boring new tab with a minimalist, dark-themed interface that's as functional as it is beautiful.
 
