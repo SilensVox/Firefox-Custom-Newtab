@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges">
+  <rect width="160" height="90" fill="#07050a"/>
+  <rect y="0" width="160" height="22" fill="#100b18"/>
+  <rect y="22" width="160" height="20" fill="#1a1224"/>
+  <rect y="42" width="160" height="24" fill="#21172e"/>
+  <rect y="66" width="160" height="24" fill="#07050a"/>
+  <rect x="39" y="18" width="8" height="8" fill="#c1a989" opacity=".76"/>
+  <rect x="8" y="14" width="1" height="1" fill="#b9a891"/><rect x="20" y="32" width="1" height="1" fill="#77677c"/><rect x="63" y="12" width="1" height="1" fill="#b9a891"/><rect x="96" y="24" width="1" height="1" fill="#77677c"/><rect x="135" y="16" width="1" height="1" fill="#b9a891"/>
+  <rect x="12" y="38" width="19" height="2" fill="#2a1f35"/><rect x="31" y="39" width="15" height="2" fill="#31233e"/><rect x="88" y="34" width="29" height="2" fill="#2c2038"/><rect x="121" y="36" width="20" height="2" fill="#271d32"/>
+  <polygon points="-10,76 23,48 57,76" fill="#120d1a"/><polygon points="44,76 78,40 112,76" fill="#191322"/><polygon points="95,76 130,45 166,76" fill="#120d1a"/>
+  <polygon points="-12,84 20,61 52,84" fill="#08060d"/><polygon points="48,84 80,58 112,84" fill="#0a0710"/><polygon points="105,84 132,60 164,84" fill="#08060d"/>
+  <rect y="79" width="160" height="11" fill="#050307"/>
+  <rect x="34" y="74" width="2" height="9" fill="#040307"/><rect x="55" y="72" width="3" height="11" fill="#040307"/><rect x="108" y="75" width="2" height="8" fill="#040307"/>
+</svg>

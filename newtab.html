@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pragyan Home</title>
+  <link rel="stylesheet" href="newtab.css" />
+</head>
+<body>
+  <div class="shade"></div>
+  <div class="grain"></div>
+
+  <main class="page-shell" aria-label="Custom Firefox home page">
+    <section class="clock-area" aria-label="Current time and date">
+      <div id="time">00:00</div>
+      <div id="date">Loading date...</div>
+    </section>
+
+    <section class="search-area" aria-label="Search box">
+      <form id="searchForm" class="search-box" action="https://www.google.com/search" method="GET">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="searchInput" name="q" type="text" autocomplete="off" placeholder="Search quietly..." autofocus />
+        <span class="shortcut-hint" aria-hidden="true">/</span>
+      </form>
+    </section>
+  </main>
+
+
+  <button id="lizardButton" class="lizard-button" type="button" aria-label="Play lizard sound" title="lizard lizard">
+    <span class="lizard-card" aria-hidden="true">
+      <span class="phone-glow"></span>
+    </span>
+  </button>
+
+  <audio id="lizardAudio" preload="auto" src="sounds/lizard-lizard.mp3"></audio>
+
+  <script src="newtab.js"></script>
+</body>
+</html>
